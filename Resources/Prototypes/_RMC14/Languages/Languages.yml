@@ -167,7 +167,7 @@
   expectedVocabularySize: 130
   obfuscationMethod:
     !type:SyllableObfuscation
-    replacement: ["да", "нет", "что", "как", "где", "кто", "все", "это", "был", "она"]
+    replacement: ["da", "nyet", "chto", "kak", "gde", "kto", "vse", "eto", "byl", "ona"] # Stories-LanguageAdaptation
     minSyllables: 1
     maxSyllables: 4
   speechOverride:
@@ -262,7 +262,7 @@
   expectedVocabularySize: 100
   obfuscationMethod:
     !type:SyllableObfuscation
-    replacement: ["*waves*", "*gestures*", "*points*", "*nods*", "*shakes head*", "*thumbs up*", "*claps*", "*motions*", "*indicates*", "*signals*"]
+    replacement: ["*машет*", "*жестикулирует*", "*указывает*", "*кивает*", "*качает головой*", "*thumbs up*", "*хлопает*", "*показывает палец вверх*", "*обозначает*", "*сигнализирует*"] # Stories-LanguageAdaptation
     minSyllables: 1
     maxSyllables: 1
 
@@ -282,7 +282,7 @@
   expectedVocabularySize: 40
   obfuscationMethod:
     !type:SyllableObfuscation
-    replacement: ["ook", "eek", "aa", "hoo", "ooka", "kee", "rah", "ik", "uh", "chit"]
+    replacement: ["ууу", "ыыы", "ааа", "буга", "уга", "кии", "раа", "ик", "угх", "чит"] # Stories-LanguageAdaptation
     minSyllables: 1
     maxSyllables: 3
   speechOverride:
