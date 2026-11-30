@@ -262,7 +262,7 @@
   expectedVocabularySize: 100
   obfuscationMethod:
     !type:SyllableObfuscation
-    replacement: ["*машет*", "*жестикулирует*", "*указывает*", "*кивает*", "*качает головой*", "*thumbs up*", "*хлопает*", "*показывает палец вверх*", "*обозначает*", "*сигнализирует*"] # Stories-LanguageAdaptation
+    replacement: ["*махает руками*", "*артикулирует руками*", "*указывает*", "*кивает*", "*трясёт головой*", "*показывает палец вверх*", "*хлопает*", "*жестикулирует*", "*обозначает*", "*сигнализирует*"] # Stories-LanguageAdaptation
     minSyllables: 1
     maxSyllables: 1
 
