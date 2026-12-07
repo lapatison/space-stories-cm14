@@ -1,12 +1,12 @@
-ent-RMCEncryptionKeyBureau = ключ шифрования бюро
+ent-RMCEncryptionKeyBureau = ключ шифрования БКМ
     .desc = { ent-CMEncryptionKey.desc }
-ent-RMCEncryptionKeyBureauDamaged = поврежденный ключ шифрования бюро
+ent-RMCEncryptionKeyBureauDamaged = повреждённый ключ шифрования БКМ
     .desc = { ent-CMEncryptionKey.desc }
 ent-RMCEncryptionKeyMarineNV = ключ шифрования колониальных морпехов
     .desc = { ent-CMEncryptionKey.desc }
-ent-RMCEncryptionKeyDukes = герцогский ключ шифрования
+ent-RMCEncryptionKeyDukes = ключ шифрования Дюка
     .desc = { ent-CMEncryptionKey.desc }
 ent-RMCEncryptionKeyERT = ключ шифрования ОБР
     .desc = { ent-CMEncryptionKey.desc }
-ent-RMCEncryptionKeyFreelancer = ключ шифрования фрилансера
+ent-RMCEncryptionKeyFreelancer = ключ шифрования фрилансеров
     .desc = { ent-CMEncryptionKey.desc }
