@@ -16,6 +16,4 @@ ent-RMCDrinkFlaskHippieWater = фляга восторга хиппи
     .suffix = Заполненный
 ent-RMCWeYaThermos = термос Ве-Я
     .desc = Стильный металлический термос, украшенный цветами корпорации Вестон-Ямада. Реклама утверждает, что он выдерживает ядерноый взрыв, хотя это, скорее всего, просто пиар.
-ent-RMCWeYaCanteen = weston-yamada canteen
-    .desc = A stylish, resilient canteen bearing the logo of the Weston-Yamada Corporation. A perfect fit for employees who work in tough conditions.
 

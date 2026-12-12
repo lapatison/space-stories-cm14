@@ -1,7 +1,7 @@
 ent-CMCigarettePackLuckySlothsMini = мини-пачка "Лаки Слотс"
     .desc = Эти пачки по четыре "Лаки" кладут в каждый ИРП. Они не так хороши, как "Эмбасси Краунс" из некоторых ИРП ИТС, но хотя бы бесплатные.
 ent-RMCCigarettePackLuckySloths = пачка "Лаки Слотс"
-    .desc = "Лаки Слотс" — это отличный табак! 9 из 10 врачей утверждают: "Лаки Слотс" — главная причина рака лёгких у морпехов.
+    .desc = "Лаки Слотс" - это отличный табак! 9 из 10 врачей утверждают: "Лаки Слотс" - главная причина рака лёгких у морпехов.
 ent-RMCCigarette = { ent-Cigarette }
     .desc = Скрутка табака и никотина без фильтра. При курении такой сигареты в рот попадает ещё больше смол и копоти.
 ent-RMCCigaretteBlackRoll = { ent-RMCCigarette }
@@ -23,7 +23,7 @@ ent-RMCCigarettePackExecutiveSelectMini = мини-пачка "Экзекьют�
 ent-RMCCigarettePackArcturianAce = пачка "Арктуриан Эйс"
     .desc = Бюджетная марка сигарет в ярко-синей упаковке. Вы подозреваете, что они не очень-то полезны, но какая разница, когда это "Арктуриан", детка!
 ent-RMCCigarettePackLadyFingers = пачка "Леди-фингерс"
-    .desc = These intensely strong unfiltered menthol cigarettes don't seem very ladylike. They don't seem very fingerlike for that matter, either. Smoking may kill, but poor branding is almost as bad.
+    .desc = Эти чрезвычайно крепкие нефильтрованные ментоловые сигареты кажутся не очень женственными. Да и на пальцы, в общем-то, не очень похожи. Курение может убивать, но плохой брендинг почти так же плох.
 ent-RMCCigarettePackElectroGolds = пачка "Кирлан Электро Голдс"
     .desc = С любовью свёрнуты на заводе для ВАШЕГО удовольствия. Для тех случаев, когда вы хотите выглядеть круто, а риск медленной ужасной смерти не имеет значения.
 ent-RMCCigarettePackKoorlanderGold = пачка "Курлендер Голд"
